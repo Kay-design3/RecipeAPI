@@ -1,0 +1,130 @@
+[
+  {
+    "id": "053c29ad4e",
+    "name": "Chinese Rice",
+    "ingredients": [
+      "rice",
+      "carrots",
+      "peas"
+    ],
+    "steps": [
+      "boil rice",
+      "fry vegetables",
+      "mix together"
+    ]
+  },
+  {
+    "id": "a1b2c3d4e5",
+    "name": "Fried Rice",
+    "ingredients": [
+      "rice",
+      "carrots",
+      "green beans",
+      "sweet corn",
+      "onions",
+      "vegetable oil",
+      "soy sauce"
+    ],
+    "steps": [
+      "Boil rice until almost soft",
+      "Heat oil in a pan",
+      "Fry onions and vegetables",
+      "Add rice and stir well",
+      "Add soy sauce and mix",
+      "Cook for a few minutes and serve"
+    ]
+  },
+  {
+    "id": "f6g7h8i9j0",
+    "name": "Jollof Rice",
+    "ingredients": [
+      "rice",
+      "tomatoes",
+      "pepper",
+      "onions",
+      "vegetable oil",
+      "tomato paste",
+      "spices"
+    ],
+    "steps": [
+      "Blend tomatoes, pepper, and onions",
+      "Fry the mixture with oil and tomato paste",
+      "Add spices and seasoning",
+      "Add rice and water",
+      "Cook until rice is soft",
+      "Serve hot"
+    ]
+  },
+  {
+    "id": "k1l2m3n4o5",
+    "name": "Pancakes",
+    "ingredients": [
+      "flour",
+      "milk",
+      "eggs",
+      "sugar",
+      "butter",
+      "baking powder"
+    ],
+    "steps": [
+      "Mix dry ingredients together",
+      "Add milk and eggs",
+      "Whisk until smooth",
+      "Heat a pan and add butter",
+      "Pour batter and cook both sides",
+      "Serve with syrup"
+    ]
+  },
+  {
+    "id": "p6q7r8s9t0",
+    "name": "Scrambled Eggs",
+    "ingredients": [
+      "eggs",
+      "butter",
+      "salt",
+      "pepper"
+    ],
+    "steps": [
+      "Crack eggs into a bowl",
+      "Whisk eggs with salt and pepper",
+      "Heat butter in a pan",
+      "Pour eggs into pan",
+      "Stir continuously until cooked",
+      "Serve immediately"
+    ]
+  },
+  {
+    "id": "u1v2w3x4y5",
+    "name": "Spaghetti",
+    "ingredients": [
+      "spaghetti",
+      "tomato sauce",
+      "onions",
+      "garlic",
+      "vegetable oil",
+      "spices"
+    ],
+    "steps": [
+      "Boil spaghetti until soft",
+      "Heat oil and fry onions and garlic",
+      "Add tomato sauce and spices",
+      "Mix spaghetti with sauce",
+      "Cook for a few minutes",
+      "Serve hot"
+    ]
+  },
+  {
+    "id": "fcd76bf658",
+    "name": "Tomato Rice",
+    "ingredients": [
+      "rice",
+      "tomato",
+      "pepper"
+    ],
+    "steps": [
+      "blend tomatoes",
+      "cook sauce",
+      "add rice"
+    ]
+  }
+]

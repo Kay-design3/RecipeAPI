@@ -1,0 +1,50 @@
+POST http://localhost:3000/recipe/create
+Content-Type: application/json
+
+{
+  "name": "Chinese Rice",
+  "ingredients": ["rice", "carrots", "peas"],
+  "steps": ["boil rice", "fry vegetables", "mix together"]
+}
+
+###
+POST http://localhost:3000/recipe/create
+Content-Type: application/json
+
+{
+  "name": "Tomato Rice",
+  "ingredients": ["rice", "tomato", "pepper"],
+  "steps": ["blend tomatoes", "cook sauce", "add rice"]
+}
+
+###
+GET http://localhost:3000/recipe/view
+
+###
+GET http://localhost:3000/recipe/view?name=Fried Rice
+
+###
+GET http://localhost:3000/recipe/view?ingredient=rice
+
+###
+GET http://localhost:3000/recipe/view?id=8a8fb48285
+
+###
+PATCH http://localhost:3000/recipe/update/8a8fb48285
+Content-Type: application/json
+
+{
+  "ingredients": ["onions"],
+  "steps": ["serve hot"]
+}
+
+###
+PATCH http://localhost:3000/recipe/update/8a8fb48285
+Content-Type: application/json
+
+{
+  "name": "Special Fried Rice"
+}
+
+###
+DELETE http://localhost:3000/recipe/delete/8a8fb48285
